@@ -9,7 +9,7 @@ tags:
 
 # WIP (Work In Progress)
 
-**Referència: [[KANBAN]] Diapositives 12-17**
+**Referència: [[04-KANBAN]] Diapositives 12-17**
 
 **Treball en progrés**: les tasques que l'estàs fent **ara mateix**. Limitar-lo és el segon principi de Kanban.
 

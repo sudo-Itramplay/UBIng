@@ -8,7 +8,7 @@ tags:
 
 # Lead Time i Cycle Time
 
-**Referència: [[KANBAN]] Diapositiva 36**
+**Referència: [[04-KANBAN]] Diapositiva 36**
 
 Dos conceptes de **durada** que es mesuren llegint horitzontalment el [[Cumulative Flow Chart|Cumulative Flow Chart]].
 
@@ -20,4 +20,4 @@ Dos conceptes de **durada** que es mesuren llegint horitzontalment el [[Cumulati
 
 > [!warning] Truc d'examen: **Lead = client** (llarga, inclou tot el que triga des que es demana fins que el rep) · **Cycle = procés** (curta, només el temps real de treball). El lead time és **≥** que el cycle time.
 
-Vegeu també: [[KANBAN]] · [[WIP]]
+Vegeu també: [[04-KANBAN]] · [[WIP]]

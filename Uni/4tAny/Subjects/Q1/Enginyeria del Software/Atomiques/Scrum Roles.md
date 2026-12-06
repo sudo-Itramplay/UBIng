@@ -8,7 +8,7 @@ tags:
 
 # Scrum Roles
 
-**Referència: [[SCRUM]] Diapositives 5-7**
+**Referència: [[02-SCRUM]] Diapositives 5-7**
 
 Tres rols, cap de caps:
 

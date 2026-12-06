@@ -9,7 +9,7 @@ tags:
 
 # Definition of Done
 
-**Referència: [[SCRUM]] Diapositives 13, 22**
+**Referència: [[02-SCRUM]] Diapositives 13, 22**
 
 Conjunt de **criteris que un element ha de complir per considerar-se "fet"**. És el que separa "fet" de "gairebé fet".
 

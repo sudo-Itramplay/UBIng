@@ -8,7 +8,7 @@ tags:
 
 # Cumulative Flow Chart
 
-**Referència: [[KANBAN]] Diapositives 34-36**
+**Referència: [[04-KANBAN]] Diapositives 34-36**
 
 Eina per **mesurar i gestionar el flux** de treball.
 
@@ -22,4 +22,4 @@ Com es llegeix:
 
 > [!tip] Distinció ràpida: **amplada vertical d'una banda** = quantes tasques hi ha **ara** (WIP); **amplada horitzontal d'una banda** = quant triga a passar-hi una tasca (lead/cycle time).
 
-Vegeu també: [[WIP]] · [[KANBAN]]
+Vegeu també: [[WIP]] · [[04-KANBAN]]

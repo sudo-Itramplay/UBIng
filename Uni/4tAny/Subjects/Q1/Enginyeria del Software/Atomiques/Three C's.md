@@ -8,7 +8,7 @@ tags:
 
 # Three C's
 
-**Referència: [[UserStories]] Diapositiva 5**
+**Referència: [[03-UserStories]] Diapositiva 5**
 
 Els **tres llocs on viuen els detalls** d'una [[User Story|user story]]. La card només és el principi.
 

@@ -9,7 +9,7 @@ tags:
 
 # Swarm
 
-**Referència: [[KANBAN]] Diapositives 24-25, 29-30**
+**Referència: [[04-KANBAN]] Diapositives 24-25, 29-30**
 
 Pràctica de **tots a la mateixa feina** quan el flux es bloqueja o s'encalla. Apareix en dos contexts:
 
@@ -18,4 +18,4 @@ Pràctica de **tots a la mateixa feina** quan el flux es bloqueja o s'encalla. A
 
 > [!note] La idea comuna: **alliberar el flux** és responsabilitat de tot l'equip, no de qui té la tasca assignada. En lloc d'esperar o d'empènyer enrere, **todo el món ajuda on hi ha coll d'ampolla**.
 
-Vegeu també: [[Pull system]] · [[WIP]] · [[KANBAN]]
+Vegeu també: [[Pull system]] · [[WIP]] · [[04-KANBAN]]

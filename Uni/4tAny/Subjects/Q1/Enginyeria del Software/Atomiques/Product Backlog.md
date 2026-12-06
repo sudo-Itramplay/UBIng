@@ -8,7 +8,7 @@ tags:
 
 # Product Backlog
 
-**Referència: [[SCRUM]] Diapositives 8-11**
+**Referència: [[02-SCRUM]] Diapositives 8-11**
 
 Llista **refinada i prioritzada** de features que neix de la **Product Vision** de la Product Owner. És el **road map** del producte.
 

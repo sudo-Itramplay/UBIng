@@ -1,9 +1,9 @@
 ---
 data: 2026-09-14
-assignatura: EL
+assignatura: LG
 tags:
   - tipus/teoria
-  - assignatura/EL
+  - assignatura/LG
 aliases:
   - Intro
 ---
@@ -169,4 +169,4 @@ Si un bloc ha estat aprovat, **no cal reavaluar-lo**
 
 ## Enllaços relacionats
 
-- [[Uni/4tAny/Subjects/Q1/Legislacio/_Index_LG|_Index_EL Ètica i Legislació]] · [[Uni/4tAny/Horaris|Horari 4t]]
+- [[Uni/4tAny/Subjects/Q1/Legislacio/_Index_LG|Legislació]] · [[Uni/4tAny/Horaris|Horari 4t]]

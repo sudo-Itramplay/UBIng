@@ -8,7 +8,7 @@ tags:
 
 # Mono-repo i Multi-repo
 
-**Referència: [[CI_CD]] Diapositives 4-6**
+**Referència: [[05-CI_CD]] Diapositives 4-6**
 
 Estratègia de **com s'organitzen els repositoris** d'un projecte.
 

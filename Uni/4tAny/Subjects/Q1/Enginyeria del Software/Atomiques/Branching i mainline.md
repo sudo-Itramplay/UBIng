@@ -8,7 +8,7 @@ tags:
 
 # Branching i mainline
 
-**Referència: [[CI_CD]] Diapositives 7-9**
+**Referència: [[05-CI_CD]] Diapositives 7-9**
 
 Conceptes bàsics d'integració de codi:
 

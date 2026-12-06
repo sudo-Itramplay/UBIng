@@ -9,7 +9,7 @@ tags:
 
 # CI (Continuous Integration)
 
-**Referència: [[CI_CD]] Diapositives 9-11**
+**Referència: [[05-CI_CD]] Diapositives 9-11**
 
 Els desenvolupadors fan **mainline integration** tan aviat com tenen un **healthy commit** que poden compartir.
 
@@ -30,4 +30,4 @@ Comparació amb Feature Branching:
 
 > [!warning] *"Frequent integration increases the frequency of merges but reduces their complexity and risk."*
 
-Vegeu també: [[Branching i mainline]] · [[CD]] · [[KANBAN]]
+Vegeu també: [[Branching i mainline]] · [[CD]] · [[04-KANBAN]]

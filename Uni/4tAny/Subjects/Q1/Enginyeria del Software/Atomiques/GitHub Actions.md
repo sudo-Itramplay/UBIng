@@ -8,7 +8,7 @@ tags:
 
 # GitHub Actions
 
-**Referència: [[CI_CD]] Diapositives 22-28**
+**Referència: [[05-CI_CD]] Diapositives 22-28**
 
 Plataforma **CI/CD integrada a GitHub** que **automatitza build, test i deployment**.
 

@@ -10,7 +10,7 @@ tags:
 
 # CD (Continuous Delivery / Deployment)
 
-**Referència: [[CI_CD]] Diapositives 17, 26**
+**Referència: [[05-CI_CD]] Diapositives 17, 26**
 
 Dues coses **diferents** amb la mateixa sigla:
 

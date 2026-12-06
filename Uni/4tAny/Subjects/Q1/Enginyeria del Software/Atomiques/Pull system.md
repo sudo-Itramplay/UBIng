@@ -8,7 +8,7 @@ tags:
 
 # Pull system
 
-**Referència: [[KANBAN]] Diapositives 18-20**
+**Referència: [[04-KANBAN]] Diapositives 18-20**
 
 Model de flux on l'equip **pulla** feina en lloc que se li **empenti**.
 
@@ -24,4 +24,4 @@ Amb **cues** al tauler (entre equips interdependents):
 
 > [!tip] Relació amb [[WIP|els límits de WIP]]: el límit de columna **força** el pull — si la columna és plena, no pots pullar.
 
-Vegeu també: [[Swarm]] · [[KANBAN]]
+Vegeu també: [[Swarm]] · [[04-KANBAN]]

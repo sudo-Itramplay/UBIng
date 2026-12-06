@@ -10,7 +10,7 @@ tags:
 
 # Daily Scrum
 
-**Referència: [[SCRUM]] Diapositives 17-18**
+**Referència: [[02-SCRUM]] Diapositives 17-18**
 
 Reunió curta de **sincronització** de cada dia, durant el [[Sprint]].
 

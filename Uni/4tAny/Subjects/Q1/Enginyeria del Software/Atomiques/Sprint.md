@@ -8,7 +8,7 @@ tags:
 
 # Sprint
 
-**Referència: [[SCRUM]] Diapositiva 4**
+**Referència: [[02-SCRUM]] Diapositiva 4**
 
 Iteració **curta de durada fixa** sobre la qual treballa l'equip. Bloc bàsic de Scrum.
 

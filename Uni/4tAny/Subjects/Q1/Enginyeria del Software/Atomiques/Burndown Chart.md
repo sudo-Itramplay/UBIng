@@ -8,7 +8,7 @@ tags:
 
 # Burndown Chart
 
-**Referència: [[SCRUM]] Diapositives 19-20, 25**
+**Referència: [[02-SCRUM]] Diapositives 19-20, 25**
 
 Gràfic de l'**esforç restant** de [[Sprint|el sprint]] al llarg dels dies.
 

@@ -8,7 +8,7 @@ tags:
 
 # Estratègies de desplegament
 
-**Referència: [[CI_CD]] Diapositiva 18**
+**Referència: [[05-CI_CD]] Diapositiva 18**
 
 Incloure un **stage de desplegament** abans del **release** que utilitza un **entorn de testing realista**.
 

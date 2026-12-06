@@ -8,7 +8,7 @@ tags:
 
 # INVEST
 
-**Referència: [[UserStories]] Diapositives 7-13**
+**Referència: [[03-UserStories]] Diapositives 7-13**
 
 Els sis principis que ha de complir una bona **user story**. Segons el PDF, les user stories han de ser:
 

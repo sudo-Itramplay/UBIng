@@ -8,7 +8,7 @@ tags:
 
 # Piràmide de requisits
 
-**Referència: [[UserStories]]** · *(imatge de classe; el PDF no la defineix)*
+**Referència: [[03-UserStories]]** · *(imatge de classe; el PDF no la defineix)*
 
 ![[Piramide Requisits.png]]
 

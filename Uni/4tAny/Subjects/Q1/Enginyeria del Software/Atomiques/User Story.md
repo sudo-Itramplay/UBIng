@@ -8,7 +8,7 @@ tags:
 
 # User Story
 
-**Referència: [[UserStories]] Diapositives 4-6, 15-17**
+**Referència: [[03-UserStories]] Diapositives 4-6, 15-17**
 
 **Requisit d'usuari** que s'ha d'implementar al sistema lliurat, escrit per **iniciar la conversa** — no és una especificació final.
 

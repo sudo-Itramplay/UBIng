@@ -21,14 +21,14 @@ aliases:
 ## Què va dir el profe a classe
 
 - **Format previst**: un **exemple/enunciat breu** i identificar quina norma el fa vàlid o invàlid (p. ex. fals autònom → per què és il·legal; què invalida un contracte).
-- **Lliçó 1: NO entra res** (d'[[examen]]) → els casos de la Lliçó 1 que hi ha a sota són només **entrenament del mètode**.
+- **Lliçó 1: NO entra res** (d'[[_Index_LG#Examen]]) → els casos de la Lliçó 1 que hi ha a sota són només **entrenament del mètode**.
 - **"Un de protecció de dades molt difícil"** → la **Lliçó 3 (RGPD) és prioritat 1**. Frase del profe a [[classe6]]: **"les de les xarxes socials són sempre o pràcticament tots il·legals"**.
 - **Temps**: **60 min màx**; el profe és molt estricte amb el temps; **"quant més curt millor"** (respostes molt curtes i directes).
 
 > [!warning] Sobre la penalització d'1,5 punts/minut
 > El **1,5 punts/minut** és la penalització documentada de la **PAC 2 oral** — **no l'afirmis per a la PAC 1**.
 
-- **"Preguntes de juristes trampa"** ([[classe2]]): llibertat de pacte **sí, però amb límits**; les **normes que protegeixen la part feble són imperatives** — **signar no convalida una clàusula nul·la**; **frau de llei** (la Júlia: la llei de cobertura **no s'aplica quan encobreix el laboral**).
+- **"Preguntes de juristes trampa"** ([[Classes/classe2]]): llibertat de pacte **sí, però amb límits**; les **normes que protegeixen la part feble són imperatives** — **signar no convalida una clàusula nul·la**; **frau de llei** (la Júlia: la llei de cobertura **no s'aplica quan encobreix el laboral**).
 
 **Exemple de classe → concepte** (taula petita):
 
@@ -40,7 +40,7 @@ aliases:
 | Movistar → Vodafone | Portabilitat (**art. 20 RGPD**) |
 | ASNEF vs CIRBE | Bases de legitimació / tractaments per llei |
 | Preguntar pels fills | **art. 17 ET** → nul·la |
-| Severabilitat | Només cau la clàusula ([[classe3]]) |
+| Severabilitat | Només cau la clàusula ([[Uni/4tAny/Subjects/Q1/Legislacio/Classes/classe3]]) |
 | "L'ordre públic no està definit" | Trampa: **cita l'art. 1255 CC**, no el defineixis |
 | Dret de limitació | "el 7è molt important" i "difícil... fer-lo especialment important" (la font no concreta a quin dret correspon) |
 
@@ -51,11 +51,11 @@ aliases:
 > [!note] Discrepància de fonts d'obligacions
 > El profe classifica **5 categories** de fonts de les obligacions vs **art. 1089 CC** (4). A l'examen, **cita l'art. 1089 CC**.
 
-**Fora d'abast confirmat** ([[Classe1-Introduccio-Dret]]):
+**Fora d'abast confirmat** ([[T1-Introduccio-al-Dret]]):
 - **Hobbes / contracte social** — "(NO al examen)".
 - Els **15 drets fonamentals** — probablement no surt a examen.
 
-**Referència: [[examen]] + [[classe2]], [[classe3]], [[classe5]], [[classe6]]**
+**Referència: [[_Index_LG#Examen]] + [[Classes/classe2]], [[Uni/4tAny/Subjects/Q1/Legislacio/Classes/classe3]], [[classe5]], [[classe6]]**
 
 ---
 
@@ -106,7 +106,7 @@ Context (no és aquest examen): **PAC 2** = exposició oral en grup (10 min + 5 
 - **③ + ④ Article:** **art. 1255 CC** — l'autonomia de la voluntat no legitima eludir normes imperatives → el "contracte mercantil" **no és el règim aplicable**; la renúncia a la protecció laboral **no és possible** (norma imperativa).
 - **⑤ Conseqüència:** relació laboral real; l'acomiadament immediat és injustificat.
 - **⑥ Variació (fills):** preguntar si té intenció de tenir fills = **discriminació (art. 17 ET)** → **nul·la de ple dret**.
-**Referència: PDF "01. Lliçó 1. Casos pràctics"**
+**Referència: PDF "01. Lliçó 1 (Casos)"**
 
 ### Lliçó 1 — Cas 2: La clàusula de responsabilitat sense límit (en Marc)
 **No entra a l'examen — entrenament del mètode**
@@ -119,10 +119,10 @@ Context (no és aquest examen): **PAC 2** = exposició oral en grup (10 min + 5 
 - **③ + ④ Article:** **art. 1255 CC** — les parts poden pactar el que vulguin **sempre que no sigui contrari a les lleis, la moral ni l'ordre públic** → davant d'una **norma imperativa**, el contracte **no preval**: clàusula **nul·la de ple dret i es té per no posada en el contracte**.
 - **⑤ Conseqüència:** la responsabilitat es limita segons el règim legal, no segons la clàusula.
 - **⑥ Variació:** si fos un consumidor, encara pitjor — normes imperatives protectores de la part feble.
-**Referència: PDF "01. Lliçó 1. Casos pràctics"**
+**Referència: PDF "01. Lliçó 1 (Casos)"**
 
 ### Lliçó 2 — Cas 1: TechMarket / Laia (la plataforma "mer intermediari")
-Enunciat complet i respostes orientatives: veure **[[Classe2-Casos Practiques]]** (no es duplica aquí). Model compacte del que hi falta:
+Enunciat complet i respostes orientatives: veure **[[T2-Obligacions-i-Contractes]]** (no es duplica aquí). Model compacte del que hi falta:
 
 - **① Classifica:** dret privat, contractació electrònica **B2C**. Relacions contractuals diferents: Laia–Digital World (**compravenda**), relació Laia–TechMarket, relació TechMarket–venedor.
 - **② Substància:** que les condicions diguin "**mer intermediari**" **no és suficient per si sol** → valorar les funcions reals de la plataforma (cobra el preu, filtra venedors, gestiona devolucions...) — marc de responsabilitat de plataformes: **DSA, Reglament (UE) 2022/2065**.
@@ -131,7 +131,7 @@ Enunciat complet i respostes orientatives: veure **[[Classe2-Casos Practiques]]*
 - **⑤ Conseqüència / remeis:** venedor fora de la UE → problema real de **jurisdicció i execució** de la reclamació. Remeis del consumidor (**Directiva 2019/771**): **reparació, substitució, reducció del preu i resolució del contracte** (al dret català, aplicables a qualsevol compravenda).
 - **⑥ Variació:** marcar "he llegit i accepto" **no garanteix** la incorporació vàlida de tot el contingut.
 - **Resum:** ① relacions: compravenda Laia–Digital World + relació Laia–TechMarket + TechMarket–venedor; ② B2C; ③ "mer intermediari" no basta (funcions reals); ④ venedor fora UE = problema d'execució; ⑤ casella ≠ incorporació vàlida (art. 7 LCGC); ⑥ remeis: reparació, substitució, reducció del preu, resolució; ⑦ amb control de la plataforma, paper jurídic canvia (DSA).
-**Referència: PDF "02. Lliçó 2. Casos pràctics"**
+**Referència: PDF "02. Lliçó 2 (Casos)"**
 
 ### Lliçó 2 — Cas 2: En Pol i el "contracte de pràctiques"
 **Enunciat (resum):** en Pol, enginyer recent titulat, contractat 12 mesos com a "pràctiques" amb horari 9–18h, ordinador de l'empresa, ordres del cap i període de prova de **6 mesos**. Al cap de 3 mesos el prescindeixen "durant el període de prova" sense justificar-lo, just després d'explicar que té una malaltia amb revisions mèdiques (i el cap havia dit que necessitaven algú "que no faltés al metge"). Una companya igual només tenia **2 mesos** de prova.
@@ -145,7 +145,7 @@ Enunciat complet i respostes orientatives: veure **[[Classe2-Casos Practiques]]*
 - **⑦ Variacions:** 
   - Prova de 2 mesos vs 6 mesos de la companya → **no automàticament incorrecte**: cal informació addicional (conveni, titulació, funcions), però és un **indici de tracte desigual**.
   - Alta falsa d'autònom → mateixa problemàtica que el **Cas 1 de la Lliçó 1** (**frau de llei**).
-**Referència: PDF "02. Lliçó 2. Casos pràctics"**
+**Referència: PDF "02. Lliçó 2 (Casos)"**
 
 ### Lliçó 3 — Kutxabank i Dojo Tarraco — EL CAS DIFÍCIL (prioritat 1)
 
@@ -153,7 +153,7 @@ Enunciat complet i respostes orientatives: veure **[[Classe2-Casos Practiques]]*
 > *"Analitzeu els dos formularis de consentiment informat al tractament de dades personals i indiqueu si són conformes o no a l'RGPD i justifiqueu-ho."*
 
 L'enunciat és només aquesta frase + les imatges dels dos formularis: **tot el treball és aplicar el checklist RGPD formulari per formulari**. **Verdict: cap dels dos és conforme.**
-**Referència: PDF "03. Lliçó 3. Casos pràctics (enunciat)"**
+**Referència: PDF "03. Lliçó 3 (Casos enunciat)"**
 
 > [!tip] Checklist de base del consentiment (memoritza-la)
 > **Consentiment = art. 4.11 + art. 7 RGPD**: **lliure, específic, informat, inequívoc, afirmatiu i revocable** (les 6 condicions — totes necessàries).
@@ -237,16 +237,14 @@ El format previst: un exemple o enunciat breu i identificar quina norma el fa v�
 
 ## Cobertura pendent
 
-- **Lliçó 4 (Propietat intel·lectual):** sense notes de classe → no coberta aquí (només hi ha el consell de mètode de la L4).
-- **Reglament d'IA:** 4t tema del curs, sense notes de classe; per la intel·ligència de classe és prioritat baixa ("super mega ràpid") — si surt, **verifica l'art. 99**.
-- Si surten, caldria un resum específic.
+- **Lliçó 4 (Propietat intel·lectual):** **coberta** → [[T4-Propietat-Intellectual]] (teoria) + [[Resums/R04-Diap-Propietat-Intellectual|diapositives]] i [[Resums/R04-ResumProfe-Propietat-Intellectual|resum del professor]]. El consell de mètode de la L4 (operació tècnica → dret d'explotació) és a dalt.
+- **Reglament d'IA:** 4t tema del curs, sense material del professor → **fora de la PAC 1** (l'únic que en surt és l'**art. 53.1** a la Lliçó 4). Si mai entra al Sistema B, caldria un resum específic.
 
 ---
 
 ## Enllaços relacionats
 
-- [[Classe2-Casos Practiques]]
+- [[T1-Introduccio-al-Dret]]
+- [[T2-Obligacions-i-Contractes]]
 - [[_Index_LG]]
-- [[Fonts Obligacions i Contracte Civil]]
-- [[Contracte Laboral]]
-- [[Intro]]
+- [[Uni/4tAny/Subjects/Q1/Legislacio/Intro]]

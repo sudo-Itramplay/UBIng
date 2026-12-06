@@ -8,7 +8,7 @@ tags:
 
 # Inspect and Adapt
 
-**Referència: [[SCRUM]] Diapositives 2, 18, 22-23**
+**Referència: [[02-SCRUM]] Diapositives 2, 18, 22-23**
 
 Tema central de Scrum. Com que desenvolupar implica **aprendre, innovar i sorpreses**, Scrum mana:
 

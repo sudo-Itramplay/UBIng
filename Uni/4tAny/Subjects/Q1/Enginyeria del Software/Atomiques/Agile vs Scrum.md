@@ -8,7 +8,7 @@ tags:
 
 # Agile vs Scrum
 
-**Referència: [[SCRUM]] Diapositiva 2** *(el PDF només diu "Scrum is an agile methodology"; el que segueix és marc general)*
+**Referència: [[02-SCRUM]] Diapositiva 2** *(el PDF només diu "Scrum is an agile methodology"; el que segueix és marc general)*
 
 | | **Agile** | **Scrum** |
 |---|---|---|

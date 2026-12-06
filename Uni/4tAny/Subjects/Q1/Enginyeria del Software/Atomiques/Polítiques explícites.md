@@ -8,7 +8,7 @@ tags:
 
 # Polítiques explícites
 
-**Referència: [[KANBAN]] Diapositives 31-33**
+**Referència: [[04-KANBAN]] Diapositives 31-33**
 
 Tercer principi de Kanban: **Make Policies Explicit**. Es tracta de definir **el procés d'assegurament de qualitat** (QA Process) de manera **visible**.
 
@@ -27,4 +27,4 @@ Exemple del PDF:
 
 > [!tip] Les polítiques són el lloc on es defineix **quan un item pot passar de stage** — connecta amb la [[Definition of Done]] de Scrum.
 
-Vegeu també: [[KANBAN]] · [[Swarm]]
+Vegeu també: [[04-KANBAN]] · [[Swarm]]
