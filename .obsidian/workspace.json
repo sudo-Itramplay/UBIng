@@ -23,7 +23,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Conjunt de tots els items recomanables.md",
+                "file": "Uni/4tAny/Subjects/Q1/Enginyeria del Software/07-Estimating-Planning-AI.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -38,34 +38,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Conjunt de tots els items recomanables"
-            }
-          },
-          {
-            "id": "c2a22b35b51d1ede",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Conjunt de tots els usuaris.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Conjunt de tots els usuaris"
+              "title": "07-Estimating-Planning-AI"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -215,16 +192,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "ae468fa443a5ae59",
+  "active": "240399284ce5aedc",
   "lastOpenFiles": [
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/Preparació Activitat CI-CD.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/PDFs/Examen/WhatsApp Image 2026-12-04 at 19.01.35.jpeg",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/PDFs/Examen/WhatsApp Image 2026-12-04 at 19.01.33.jpeg",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/PDFs/Examen/WhatsApp Image 2026-12-04 at 19.01.36.jpeg",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/PDFs/Examen/WhatsApp Image 2026-12-04 at 19.01.32.jpeg",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/PDFs/Examen/WhatsApp Image 2026-12-04 at 19.01.34.jpeg",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/PDFs/Examen",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/07-Estimating-Planning-AI.md",
+    "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Conjunt de tots els usuaris.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/06-Planning.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/05-CI_CD.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/04-KANBAN.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/03-UserStories.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/02-SCRUM.md",
+    "Uni/4tAny/Subjects/Q1/Enginyeria del Software/01-AGILE.md",
+    "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Conjunt de tots els items recomanables.md",
     "Uni/3rAny/Subjects/Q1/TNUI/Tallers/Reava/Apunts Diapos.md",
     "Uni/4tAny/Subjects/Q1/Etica i Legislacio/Etica/Classe1.md",
     "Uni/4tAny/Subjects/Q1/Etica i Legislacio/Etica/Intro-Etica.md~",
     "Uni/3rAny/Subjects/Q1/TNUI/Tallers/Reava/Repassar.md",
     "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Funció d'utilitat.md",
     "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Inferir.md",
-    "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Conjunt de tots els items recomanables.md",
-    "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/PPT3i4/Conjunt de tots els usuaris.md",
     "Uni/3rAny/Subjects/Q1/TNUI/ThTNUI/T1/Resum Relacional de TNUI.md",
     "Uni/3rAny/Subjects/Q1/TNUI/Tallers/1rParcial/PPT5/Interès.md",
     "Uni/3rAny/Subjects/Q1/TNUI/Tallers/1rParcial/PPT5/Confiança.md",
@@ -242,29 +233,15 @@
     "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Generalització.md",
     "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Teorema No Free Lunch.md",
     "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Preprocessament de Dades.md",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Normalització.md",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Discretització i Encoding.md",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Definicions de Dades.md",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Revisió Estadística.md",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Projecte ML.md",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Tipus ML.md",
     "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/Classe~",
     "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/PDFs/ML2-2026.pdf",
-    "Uni/4tAny/Subjects/Q1/Aprenentatge Automatic/PDFs/ML2-2026.pdf.crdownload",
-    "Uni/3rAny/Subjects/Q2/Lògica i Llenguatges/01-Parcial-1/Resum Primer Parcial.md",
-    "Personal/Carnet/A2/TeoricoCompletoA2.md",
     "Untitled.canvas",
     "Uni/3rAny/Visio/Final/HaarExample.jpg",
     "Uni/3rAny/Visio/Final/2026-01-14_17-16.png",
     "Uni/3rAny/Xarxes/Parcial25-26/Resum/2026-01-03_11-38.png",
     "Uni/3rAny/Xarxes/Parcial25-26/Resum/2026-01-03_11-19.png",
     "Uni/3rAny/Xarxes/Parcial25-26/Resum/2026-01-03_10-41.png",
-    "Uni/3rAny/Xarxes/Parcial25-26/Resum/Pasted image 20260103102324.png",
-    "Uni/3rAny/Visio/Pràctiques/P4/Pasted image 20251202113010.png",
-    "Altres/Recursos/WhatsApp Image 2025-11-29 at 09.43.43.jpeg",
     "Uni/3rAny/IA/T1/Markov/Representació decisions Markov.canvas",
-    "Uni/3rAny/Parcials/ThVA/Pasted image 20251103094959.png",
-    "Uni/3rAny/Parcials/ThVA/Pasted image 20251103094922.png",
     "Uni/3rAny/Parcials/ThTNUI/PPT3i4/Netflix Recommends.canvas",
     "Uni/3rAny/Parcials/ThTNUI/Netflix Recommends.canvas",
     "Uni/3rAny/Parcials/ThTNUI/Exemple Recomanador/Netflix Recommends.canvas",
