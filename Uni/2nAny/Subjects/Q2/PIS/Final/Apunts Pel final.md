@@ -1,0 +1,135 @@
+---
+assignatura: PIS
+tags:
+  - tipus/parcial
+  - assignatura/PIS
+---
+
+# Apunts Pel final
+
+#### Apunts Esquematitzats per a la Detecció d'Errors en un Projecte Android (PIS)
+- Aquests apunts es basen en els criteris d'avaluació tècnica del PIS i els teus tips.
+- **Organització General i Dependències:**
+  - **AppContainer:**
+    - Totes les injeccions de dependències han de ser globals i estar definides a AppContainer (o un mòdul similar de DI)[cite: 13].
+    - Assegurar que tots els repositoris i casos d'ús estiguin instanciats correctament aquí.
+  - **Estructura de Mòduls:**
+    - El codi ha d'estar organitzat en mòduls presentation, features, domain i data[cite: 13].
+    - Revisar els imports per assegurar que cada mòdul només accedeix a les capes inferiors (p. ex., presentation no hauria de fer import de data directament, sinó a través de features).
+- **Capa de Presentation (Android/UI):**
+  - **Activitats/Fragments:**
+    - Només han de contenir codi relacionat amb:
+      - Delegació en models de vista.
+      - Interfície gràfica.
+      - Definició d'escoltadors d'esdeveniments d'interacció de l'usuari amb la vista[cite: 10].
+    - No han de guardar dades d'estat; aquesta responsabilitat recau en els ViewModels[cite: 10].
+    - Es comuniquen amb els ViewModels exclusivament mitjançant LiveData (no MutableLiveData directament)[cite: 10].
+  - **ViewModels:**
+    - Han de definir models de vista per evitar guardar dades a les activitats/fragments[cite: 10].
+    - Els ViewModels es comuniquen amb les activitats/fragments mitjançant observadors de tipus LiveData/MutableLiveData[cite: 10].
+    - Han de tenir mètodes get per tots els MutableLiveData que exposin.
+    - Deleguen la lògica de l'aplicació en classes específiques de casos d'ús (Use Cases)[cite: 13].
+    - Aquí es realitza la preparació del resultat per fer-lo presentable abans d'emetre'l a l'activitat/fragment a través de LiveData[cite: 23].
+    - La subscripció als Observables de RxJava es fa en els models de vista[cite: 23].
+  - **RecyclerView i Adaptadors:**
+    - Els adaptadors no han de modificar les dades directament; l'expert en informació és el ViewModel de l'activitat/fragment corresponent[cite: 10].
+    - Els adaptadors no han de dependre de les activitats o fragments[cite: 10].
+    - La comunicació des de l'adaptador cap a les activitats/fragments es fa amb escoltadors definits a l'adaptador[cite: 10].
+    - Els adaptadors han de rebre Objectes POJO (Plain Old Java Objects) o DTOs, no objectes de domini directament, per evitar acoblaments.
+- **Capa de Features (Lògica d'Aplicació/Casos d'Ús):**
+  - **Use Cases (UCs):**
+    - Han de delegar la lògica de persistència en repositoris, no interactuar directament amb APIs com Firebase[cite: 13].
+    - Només han de tenir un mètode execute (o similar, com invoke). Qualsevol auxiliar ha de ser privat[cite: 13].
+    - No han de tenir estat[cite: 13].
+    - Els constructors dels UCs han de rebre d'altres UCs o repositoris (abstraccions)[cite: 13].
+    - La manipulació dels Observables d'RxJava es fa mitjançant mètodes de transformació (amb encadenament) aquí[cite: 21].
+    - Aquesta capa defineix les abstraccions per als casos d'ús i repositoris[cite: 13].
+    - No pot haver-hi res més de la base de dades que la interfície del repositori.
+- **Capa de Domain (Regles de Negoci):**
+  - **Entitats i Objectes de Valor:**
+    - **Entitats:** Tenen ID i la comparació es basa en l'ID[cite: 17].
+    - **Objectes de Valor:** No tenen ID, són immutables i la comparació es basa en el valor de tots els atributs[cite: 17].
+    - Cada entitat només pot tenir el seu propi ID; en relació amb altres entitats, només pot emmagatzemar els seus IDs (no objectes de domini complets per evitar duplicitat de dades)[cite: 18].
+    - Els ViewModels poden fer servir objectes de domini per a la lògica de presentació si és necessari, però no han de ser la font de veritat de les dades.
+  - **DTOs (Data Transfer Objects):**
+    - Assegurar que no hi hagi DTOs recíprocs (p. ex., un ClientDTO que tingui un ProductDTO complet, i viceversa). Només han d'incloure IDs per referències si cal.
+- **Capa de Data (Implementació de Repositoris):**
+  - **Patró Repositori:**
+    - S'ha de seguir un patró de repositori específic: mètodes add, update, remove i tants get com siguin necessaris[cite: 15].
+    - Es defineix un repositori per cada agregat[cite: 16].
+    - Els repositoris no han de guardar informació duplicada (p. ex., no tenir Product a la col·lecció "products" i també dins dels Client de la col·lecció "clients")[cite: 18].
+  - **Programació Reactiva (RxJava):**
+    - Es creen objectes de tipus Observable (Single o Completable) de RxJava en les implementacions dels repositoris[cite: 20].
+    - Integració de codi síncron en les cadenes d'observables (defer, fromCallable, just, etc.)[cite: 22].
+    - Gestió d'errors amb onErrorReturnItem, onErrorReturnItem i/o onErrorResumeNext[cite: 23].
+- **Lògica (de negoci o app) i la seva ubicació:**
+  - La lògica de negoci (domain logic) ha d'estar principalment a la capa domain i ser implementada pels Use Cases a la capa features.
+  - La lògica d'aplicació (application logic), que coordina els casos d'ús i els repositoris, es troba a la capa features.
+  - La lògica de presentació (presentation logic) es troba als ViewModels.
+- **Dreceres de Teclat útils a Android Studio:**
+- Ctrl + Alt + L (Windows/Linux) / Cmd + Option + L (macOS): Reformateja el codi. Essencial per mantenir un estil consistent.
+- Ctrl + Alt + O (Windows/Linux) / Cmd + Option + O (macOS): Optimitza els imports (elimina els no utilitzats i organitza els existents).
+- Ctrl + N (Windows/Linux) / Cmd + O (macOS): Navegar a una classe.
+- Ctrl + Shift + N (Windows/Linux) / Cmd + Shift + O (macOS): Navegar a un fitxer.
+- Alt + Enter (Windows/Linux/macOS): Proporciona suggeriments de correcció ràpida. Molt útil per refactoritzar o implementar interfícies.
+- Ctrl + B (Windows/Linux) / Cmd + B (macOS): Anar a la declaració (de mètodes, variables, classes).
+- Shift + F6: Refactoritzar (canviar nom de variables, mètodes, classes, etc.).
+- Ctrl + Alt + Shift + T: Menú "Refactor This".
+- Ctrl + Q: Mostra la documentació ràpida del símbol sota el cursor.
+- ---
+#### Flashcards per al Projecte Integrat de Software (PIS)
+- Aquí tens les flashcards amb el format que prefereixes per a RemNote.
+- **Flashcards Normals:**
+- ¿Quina és la funció principal de les activitats/fragments en un projecte Android segons els criteris del PIS? — Les activitats/fragments només contenen codi relacionat amb la delegació en models de vista, la interfície gràfica i la definició d'escoltadors d'esdeveniments d'interacció de l'usuari amb la vista[cite: 10].
+- ¿Quina és la responsabilitat dels ViewModels respecte a les dades d'estat en les activitats/fragments? — Els ViewModels són responsables de guardar dades, evitant que les activitats/fragments ho facin directament[cite: 10].
+
+Per GUARDAR ESTATS fer ús del viewModel o serveis. Els demés nomes poden tenir estats crucials pel funcionament, i de manera molt temporal, i local
+- ¿Com es comuniquen els ViewModels amb les activitats/fragments? — Mitjançant observadors de tipus LiveData/MutableLiveData[cite: 10].
+- ¿Els adaptadors de les RecyclerView poden modificar les dades directament? — No, l'expert en informació és el ViewModel de l'activitat/fragment corresponent[cite: 10].
+- ¿Quins mòduls s'espera trobar en un projecte amb Arquitectura Neta segons el PIS? — presentation, features, domain i data[cite: 13].
+- ¿Quina és la funció principal d'una classe Use Case (UC)? — Delegar la lògica de persistència en repositoris i no interactuar directament amb APIs com Firebase[cite: 13].
+- ¿Quants mètodes execute ha de tenir una classe UC? — Només un mètode execute. Els mètodes auxiliars han de ser privats[cite: 13].
+- ¿Els casos d'ús han de tenir estat? — No, els casos d'ús no tenen estat[cite: 13].
+- ¿On s'han de definir les abstraccions per als casos d'ús i repositoris? — En el mòdul features (la capa de lògica d'aplicació)[cite: 13].
+- ¿Com s'injecten les dependències globalment en el projecte? — Els constructors dels models de vista reben abstraccions dels UCs, els UCs d'altres UCs o repositoris, i els models de vista dels UCs. S'ha de gestionar en un AppContainer[cite: 13].
+- ¿Quins mètodes ha de contenir un repositori segons el patró de repositori específic? — add, update, remove i tants get com siguin necessaris[cite: 15].
+- ¿Com es distingeixen les entitats dels objectes de valor? — Les entitats tenen ID i els objectes de valor no[cite: 17].
+- ¿Quina característica important tenen els objectes de valor? — Són immutables[cite: 17].
+- ¿Com es realitza la comparació entre entitats? — Basada en l'ID[cite: 17].
+- ¿Com es realitza la comparació entre objectes de valor? — Basada en el valor de tots els atributs[cite: 17].
+- ¿Els repositoris poden guardar informació duplicada? — No, per exemple, no es tenen els Product a la col·lecció "products" i, alhora, els mateixos "products" guardats dins els Client de la col·lecció "clients"[cite: 18].
+- ¿On es creen els objectes Observable (Single o Completable) de RxJava? — En les implementacions dels repositoris i, si escau, en les classes que implementen casos d'ús[cite: 20].
+- ¿Qui s'encarrega de la manipulació dels Observables d'RxJava mitjançant mètodes de transformació? — Les classes que implementen els UCs[cite: 21].
+- ¿On es realitza la subscripció als Observables d'RxJava? — En els models de vista[cite: 23].
+- **Flashcards Multiresposta:**
+- ¿Què s'espera dels ViewModels pel que fa a l'exposició de dades a les activitats/fragments?
+- 1.  Han de tenir mètodes get per tots els MutableLiveData que exposin.
+- 2.  Han d'exposar LiveData a les activitats/fragments, no MutableLiveData directament.
+- ¿Quines consideracions s'han de tenir amb els DTOs per evitar problemes en el model de domini?
+- 1.  No han d'haver-hi DTOs recíprocs (p. ex., un ClientDTO amb un ProductDTO complet, i viceversa).
+- 2.  Si una entitat fa referència a una altra, només s'ha de fer mitjançant l'ID de l'altra entitat, no l'objecte complet.
+- ¿Quines són algunes de les tècniques per a la integració de codi síncron en cadenes d'observables de RxJava?
+- 1.  defer [cite: 22]
+- 2.  fromCallable [cite: 22]
+- 3.  just [cite: 22]
+- ¿Quins mètodes de gestió d'errors es poden utilitzar amb RxJava?
+- 1.  onErrorReturnItem [cite: 23]
+- 2.  onErrorResumeNext [cite: 23]
+- No és obligatori 100% però mirar si hi ha proporció ==1:1== en quantitat d'Entity i PO
+- **Q:** Passos per revisar el AppContainer
+  - (1r bloc) Primer⇒ mirar k estiguin tots repos inst
+  - (2n bloc) Totes Interficies Use case
+    - Constructor nomes pot ser repo/usecase
+  - (3r bloc)View model amb els use case que necessiti han d estar aqui
+- En el viewModel totes les dades han de ser ==MutablesLiveData I PO== i tingui els seus gets PER OPERAR
+- En els adapters el tipus d'objecte qque NOMES pot ser-hi és ==PresentationObject==
+- En els adapters, les úniques accions que es poden fer han de ==Nomes modificar coses del propi adapter, pensa en SESSIONMANAGER, nomes alterarà el seu estat, i donara aquest==
+- A presentation el únic tipus de dada que es permet és ==LiveData i PO ==
+- A VM pot estar instanciat Domini? — Però no es pot operar amb ell, nomes és pre fer el mapper a PO
+- A use case No pot haver res més de la database que ==interficie repo==
+- Què vol dir fer una Injecció Global en el  nostre cas? — Mirar que en el AppContainer estiguin enstanciats els repos, usecases, i s'inicïin els viewmodel amb els paràmetres necessaris
+- Les Entity, per interaccionar entre elles, ho han de fer únicament pel — pels ValueObjects, no poden contenir-se
+- Què s'ha de fer per mirar que els DTO estiguin bé? — Que no hi hagi dades duplicades (User guardi userID i product id i product tmb
+- Quina manera Ràpida hi ha per veure si passa algo raro a la vista? — Mirar els imports, que no hi hagi elements fora dels LiveData i els PO
+- ¿Què és la lògica de domini? — Són les **regles de negoci** i els **coneixements intrínsecs** del problema que el software ha de resoldre. **Usecase clau:** Validació de dades, com ara si una contrasenya és segura (Usuari.esContrasenyaSegura(String password)).
+- ¿Què és la lògica d'aplicació? — És la que **orquestra** les operacions i interaccions per satisfer les necessitats de l'usuari. Actua com a "director d'orquestra", utilitzant i coordinant la lògica de domini. **Usecase clau:** ComprarProducteUseCase.java: coordina l'obtenció del Producte, la validació de l'estoc, l'actualització del CarretDeCompra, i la interacció amb un PagamentService.

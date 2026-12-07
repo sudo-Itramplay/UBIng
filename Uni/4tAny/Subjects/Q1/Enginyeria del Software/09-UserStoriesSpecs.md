@@ -63,13 +63,15 @@ State model `CONFIRMED → CANCELLED` · entitat `Reservation: id, diner_id, sta
 > [!tip] Code is the most precise language a developer already speaks: use it inside the spec.
 ## Step 3 — patrons EARS: un requisit per behaviour — **Referència: Diapositiva 9**
 EARS: Mavin et al., Rolls-Royce, IEEE RE'09.
-| Pattern | Template | Exemple cancel·lació |
-|---|---|---|
-| **Event-driven** | WHEN \<trigger\>, the \<system\> SHALL \<response\> | WHEN a diner cancels a CONFIRMED reservation, the API SHALL set status to CANCELLED |
-| **Unwanted behaviour** | IF \<trigger\>, THEN the \<system\> SHALL \<response\> | IF the start is less than 2 hours away, THEN the API SHALL return 409 |
-| **State-driven** | WHILE \<state\>, the \<system\> SHALL \<response\> | WHILE a reservation is CANCELLED, the API SHALL reject any change to it |
-| **Optional feature** | WHERE \<feature\>, the \<system\> SHALL \<response\> | WHERE waiting lists are enabled, the API SHALL offer the table to the next diner |
-| **Ubiquitous** | The \<system\> SHALL \<response\> | The API SHALL log every cancellation with the diner id |
+
+| Pattern                | Template                                               | Exemple cancel·lació                                                                |
+| ---------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| **Event-driven**       | WHEN \<trigger\>, the \<system\> SHALL \<response\>    | WHEN a diner cancels a CONFIRMED reservation, the API SHALL set status to CANCELLED |
+| **Unwanted behaviour** | IF \<trigger\>, THEN the \<system\> SHALL \<response\> | IF the start is less than 2 hours away, THEN the API SHALL return 409               |
+| **State-driven**       | WHILE \<state\>, the \<system\> SHALL \<response\>     | WHILE a reservation is CANCELLED, the API SHALL reject any change to it             |
+| **Optional feature**   | WHERE \<feature\>, the \<system\> SHALL \<response\>   | WHERE waiting lists are enabled, the API SHALL offer the table to the next diner    |
+| **Ubiquitous**         | The \<system\> SHALL \<response\>                      | The API SHALL log every cancellation with the diner id                              |
+
 ## Steps 4-6 — context, scope i revisió — **Referència: Diapositives 10-11**
 El que ja saps serveix: design patterns (repository, service layer, strategy) · UML i diagrames · contracts (**pre/postcondicions, OpenAPI, typed models**) · TDD/BDD (**Given/When/Then** com a check de cada requisit) · DDD (vocabulari compartit spec↔codi) · C4 i decision records.
 > [!note] Checklist de revisió (Step 6, **abans que l'agent executi**): **Unambiguous** · **Testable** · **Complete** · **Consistent** · **Scoped** · **Traceable**

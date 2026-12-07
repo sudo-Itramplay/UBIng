@@ -1,0 +1,69 @@
+---
+assignatura: EMP
+tags:
+  - tipus/teoria
+  - assignatura/EMP
+---
+
+# Th2 - Estratègia empresarial
+
+- Estratègia — Determinació d'**objectius**  i metes a llarg termini, adopció dels **cursos d'accions** i assignació de **recursos** necessàris
+- **Q:** Components d'una estratègia
+  - L'àmbit de la estratègia (ja sigui negoci o area d'actuació)
+  - Capacitats o Competències (Coses que diferèncien a la Empresa)
+  - Avantatges competitius (Pq és millor)
+  - Sinèrgia (efecte de la coordinació de diferents accions)
+- **Q:** Quins són els nivells d'estratègia?
+  - Corporativa
+  - de segment
+  - de negoci
+  - funcional
+- Defineix cada Estratègia
+  - **Q:** Corporativa
+    - Crear/Eliminar Negocis
+    - Asignació de recursos a negocis
+    - Normes d'orientació
+    - etxc
+  - **Q:** Negoci
+    - Cerca del avantatge competitiu
+  - **Q:** Funcional
+    - Estratègia basada en alguna especialitat funcionasl
+### Procès de Decisó Estratègica
+  - **Q:** Quines Eines tenim per plasmar les nostres Estratègies?
+    - Model Canva
+    - DAFO
+  - Anàlisi DAFO — Aquell cuadret que evalúa las fortalezas, debilidades, oportunidades y amenazas de una empresa.
+  - **Q:** Model Canvas — Per analitzar i crear models de negoci de forma simplificada. Entorn a la proposta de valor
+    - S'utilitza per passar de ==idsea a projecte en un model empresarial==
+  - **Q:** Beneficis del Model Canvas
+    - Millora Comprensió — Utilitza eines viusuals (més creatiu)
+    - Amples punts d'Enfocament — Manté el model de negoci enfocat amb diferents prespectivews
+    - Anàlisi estratègica — En un full es pot veure tots els elements de l'estratègia empresarial.
+  - Defineix un DAFO — ![](https://remnote-user-data.s3.amazonaws.com/4ju_v4_m1tm48nU6I-V7AfbOYijDMnX8XFnkmJWcCZ95nTdha5nqF7mxzgyLGDvVJGYH4Sebap0DAuNx2IV_NH1iMJJC3jt4QPzNx_Dkv3olvQwlZX4_WrvgrSBxQ4IA.png)
+  - Defineix un Model Canvas — ![](https://remnote-user-data.s3.amazonaws.com/s1wRtX0mlsGvhrHBsn6RXhGy6LwCrKxuPhJ3ZMHB5T4UfsK5WxQL8rN88V5Ft5-vtGiM8pYLF4DyLfTyVZr_PDv92HFuSe5ZBZhjfKQJ4UqaD34EnYTXqBiJx-p5kTyA.png)
+  - Per a que serveis un DAFO? — el DAFO (anàlisi FODA) analitza factors interns i externs per a la planificació estratègica.
+  - Per a que Serveix un model Canva — Model Canva (Business Model Canvas) se centra a dissenyar el model de negoci
+  - **Q:** Quina diferènciua hi ha entre Canva i DAFO?
+    - El Model Canva ajuda a definir com una empresa crea valor, mentre que el DAFO avalua l'entorn per identificar oportunitats i amenaces.
+    - Model Canva t'ajuda a definir com guanyaràs diners i qui seran els teus clients, mentre que el DAFO t'ajuda a veure si tens recursos suficients (fortaleses) o si hi ha competidors forts (amenaces).
+  - Quines Parts té el DAFO?
+    - **FODA**
+      - Fortaleses
+      - Oportunitats
+      - Debilitats
+      - Amenaces
+  - **Q:** Quines parts té el Model canva?
+    - **Segment de clients**: Qui són els teus clients i quins són més importants.
+    - **Proposicions de valor**: Què ofereixes/resols/necessitat satisfem als clients.
+    - **Canals**: Com arribes als clients .
+    - **Relacions amb els clients**: Com interactues amb els diferents segments de clients.
+    - **Fluxos de ingressos**: Com guanyes diners (vendes, subscripcions, etc.).
+    - **Recursos clau**: Els actius essencials per operar (personal, tecnologia).
+    - **Activitats clau**: Les tasques principals del negoci (fonts d'ingressos?).
+    - **Aliats clau**: Els socis / proveïdors que et donen suport.
+    - **Estructura de costos**: Els costos principals del teu negoci.
+- Mnemòtecnica canva
+  - **Esquerra**: El que necessites (Aliats, Activitats, Recursos, Costos) — recorda "PARC" (com un parc).
+  - **Centre**: El que ofereixes (Proposicions de valor) — recorda "V" per valor.
+  - **Dreta**: Qui serves i com et paguen (Segments, Canals, Relacions, Ingressos) — recorda "SCRR" (com "score" amb un R extra).
+    - Això pot ajudar a organitzar les parts visualment.

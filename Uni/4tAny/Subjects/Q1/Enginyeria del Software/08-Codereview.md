@@ -39,6 +39,9 @@ Revisió **sense executar** el codi, de dues maneres: **Code Review** (AKA **Pee
 > Files noves (diapo 22): **Self-review** (autor llegeix **tot el diff**, abans del PR) · **AI assistant** (prompts, mentre escriu) · **AI review bot** (advisory, en obrir el PR) · **Mutation testing** (eina + persona, cada nit).
 
 ## Quadrants i proves no funcionals (diapos 10-11)
+|     |     |
+| --- | --- |
+|     |     |
 
 - **4 quadrants** (Marick, Crispin/Gregory): Q1 tech·guia (unit, cada commit) · Q2 business·guia (acceptació, BDD) · Q3 business·critica (exploratori, UAT, humà) · Q4 tech·critica (rendiment, seguretat, **amb eines**). No és una única piràmide.
 - **No funcionals**: cada característica té el seu test — performance (**k6**, JMeter) · security (**SAST/DAST**, CodeQL, OWASP ZAP) · interacció (axe, Lighthouse) · compatibilitat (Playwright) · fiabilitat (chaos) · mantenibilitat (**SonarQube**, linters).

@@ -1,0 +1,69 @@
+---
+assignatura: DS
+tags:
+  - tipus/teoria
+  - assignatura/DS
+---
+
+# Tema 2.2 - Procès d'Especificació
+
+- Requisits Funcionals — Aquells requisits que tenen a veure directàment en detalls tècnics, d'implementació, en els k es basa l'especificació
+- Requisits Funcionals Com es modelen? — amb el model de casos d'ús
+- **Q:** Què ha de fer el sistema, les 3 especificacions
+  - Espec. d'interacció amb l'user (Casos d'ús, user Stories)
+  - Espec. de Dades- esquema conceptual de dades (Model Domini)
+  - Espec. Processos (Esquema de comportsament)´
+- Diagrama de Casos d'Ús (DCU) — diagrama que engloba els actors i les accions del sistema
+- Casos d'Ús — Descripció de la sequència d'interaccions entre els actors externs i els del sistema, enfocat a satisfer l'objectiu
+- **Q:** Difèrencies entre User Story i User Case
+  - User story
+    - simple, més aviat coceptual
+    - Inclou usuari, l'escenari i el resultat esperat
+  - User Case
+    - Més complexe, inclou requeriments funcionals
+    - apart de lo d'abans inclou fluxes alternatius, condicions de fallida i més
+- **Q:** USER STORIES característiques
+  - INVEST
+  - I-independent, no pot dependre d'una altre historia
+  - N-negotiable Deixa lloc a discussions
+  - V-valuable Dona valor AL CLIENT
+  - E-stimable, planificable
+  - S-mall, s'han de poguer programar en pocs dies (2aprox)
+  - T-testable
+- **Q:** User Stories, Quin principi té?
+  - Les tres C, les cartes
+    - CARD:
+      - COM A persona
+      - VULL això
+      - PER TAL QUE passi allò
+    - CONVERSA
+      - preguntes concretesal client (s'ha de recordar la sessió? Què fer amb contes expirades?
+    - CONFIRMACIÓ:
+      - la opcio recordar recordara inici sessió, les contes es guardaran a, ...
+- Què no descriu una User Storie — La resposta del sistema ni funcionament, nomes defineix requisit
+- Criteris d'Acceptació — Defineix una situació avaluable en PASS/FAIL
+- Criteris d'Acceptació, estructura — GIVEN, WHEN, THEN
+- **Q:** CARTES, conceptes per dissenyar-les bé
+  - PRINCIPI Do the Simplest Thing That Could Posibly Work
+  - No posar més d'un element a cada lloc:
+    - Com a usuari vull enviar i rebre missatges 🚫
+    - Com a usuari vull enviar nous missatges 👌
+    - Tot i aixíhi ha accions que poden ser dependents implicitament, per lo que depen de quina es pot donar per bona:
+Vull loguejar-me (Depen d'un registre prèvi)
+  - No sobre especificar
+    - Com a usuari vull pagar amb visa Mastercard american 🚫
+    - Com a usuari vull pagar amb targeta de crèdit 👌
+  - TOT el que especifiquem ha de ser valuós per USER no programmer
+- MODEL DE DOMINI
+  - entra en la fase d'especificació de dades
+  - Model de domini — Respresentació visual de classes Conceptuals o objectes del mon real en un domi d'interès (Model d'objectes)
+  - **Q:** Idees per crear-ne un
+    - Usar noms existents
+    - Usar nomes d'atributs elements molt simples, com nom ,data lloc
+      - Encara quehi hagi un Objecte amb nomes un nom, si l'objecte no és simple spearar
+    - Si s'úsa herència mirar que TOTS atributs super classe cuadrin amb subclasse
+    - No associar nomes a classes amb atributs, ni definir el tipus d'aquests
+    - No posar operacions CRUD (create, read, update, delete)
+    - EVITAR ENTITS DE SOFTWARE, nomes entitats conceptuals o físiques (proces quimic, Camió)
+    - ![](https://remnote-user-data.s3.amazonaws.com/YZY-rJQCSfW-Ov0rUpxB2ElMSeAqrMdf3ieKMBeijzMX7DVbL4q3xbySfPG2A3Xg0YEhMsTkSnrDelJ3qr_R6M-wH5WY5KMiqQp9MxZaIoVs5e9erNS0rOxcLgi18AiT.jpeg)
+  - ![](https://remnote-user-data.s3.amazonaws.com/W2ccLF4AIByuQ7TJ-g7ud5gzDDwkueeTR7wJK8gnKsKEOW9yi-0nmha625kCiyFPzcrQTPCsVZFDmWg9rt897u3wRHIY3hC0SKSeDvuxVEeSrxFsed1O8Q9VBjYEemqG.jpeg)

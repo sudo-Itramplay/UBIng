@@ -1,0 +1,65 @@
+---
+assignatura: EMP
+tags:
+  - tipus/teoria
+  - assignatura/EMP
+---
+
+# Th1 - Empresa i empresari
+
+- Empresa — Organització amb personalitat jurídica amb intenció de generar riquesa a través de la elaboració/Comercialització producte/servei.
+- Una empresa es considera una unitat ==de producció bàsica==
+- **Q:** Tipus Empresa més comuns segons la seva forma jurídica
+  - Empresa Individual
+  - Societat de Responsabilitat Limitada
+  - Societat Anònima
+  - Societat Cooperativa
+- Empresari — qui fixa objectius, decisions estratègiques, mitjans, administra i controla les empreses. Per tant assumeix responsabilitat total.
+- **Q:** Diferència entre Emprenedor i Empresari
+  - Emprenedor — Té idea de negoci i lluita per ella
+  - Empresari — Lideraun projecte, que no ha de pq haver creat
+  - Un emprenedor pot ser empresari, però no ha de pq ser el mateix
+- Funció de Producció
+  $$Y=f(T,L,K,A)$$
+- **Q:** Els processos de creixement empresarial solen ser per
+  - Reduir/eliminar competencia
+  - financers
+  - legals/fiscals
+  - racionalització (per aconseguir sinèrgies)
+- **Q:** Tipus de Concentració
+  - Vertical
+  - Horitzontal
+- **Q:** FORMES de Concentració
+  - Absorció
+  - Fusió
+  - Aliances (grups epreses/societats)
+  - altres
+- **Q:** Fases del procès d'Emprenedoria
+  - Idea
+  - Pla de Negoci
+  - Finançament
+  - Constitució
+  - Creixement/Consolidació
+  - Expansió
+- Pla d'Empresa — Document que identifica, descriu i analitza una oportunitat de negoci.
+- **Q:** Què examina el Pla d'Empresa?
+  - Viabilitat del mercat,
+  - tècnica,
+  - econòmica,
+  - financera
+- I què desenvolupa el Pla d'Empresa — Procediments/estratègies per convertir la idea en projecte definit
+- **Q:** Funcions Principals del Pla d'Empresa
+  - Comprovar coherència i cohesió dels membres
+  - Conté les dades rellevants del projecte
+  - Serveix com a full de ruta per controlar el projecte
+- **Q:** Estructura Pla d'Empresa
+  - Descripció idea
+  - Descripcio Producte
+  - Estudi mercat
+  - pla Marketing
+  - Pla d'Operacions
+  - Pla d'organització i recursos humans
+  - Pla jurídic/legal
+  - Estudi econòmic-financer
+  - Pla Contingència/desinversió
+- La ==inovació és un avantatge competitiu==  ja que qualsevol característica que diferencïi una empresa ho és

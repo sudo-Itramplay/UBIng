@@ -1,0 +1,166 @@
+---
+tags:
+  - tipus/teoria
+  - idioma/portugues
+---
+
+# Paraules més comuns
+
+#### 1. Bàsics i cortesia
+- Olá — Hola
+- Oi — Ei / Hola
+- Tchau — Adeu
+- Adeus — Adéu
+- Por favor — Si us plau
+- Obrigado/Obrigada — Gràcies
+- De nada — De res
+- Desculpe — Perdó
+- Com licença — Permís / Disculpi
+- Sim — Sí
+- Não — No
+- Talvez — Potser
+- Tudo bem? — Tot bé? / Com estàs?
+- Estou bem — Estic bé
+- Prazer — Encantat / de gust
+#### 2. Verbs importants
+- Ser — Ser
+- Estar — Estar
+- Ter — Tenir
+- Ir — Anar
+- Fazer — Fer
+- Comer — Menjar
+- Beber — Beure
+- Comprar — Comprar
+- Vender — Vendre
+- Pagar — Pagar
+- Querer — Voler
+- Precisar — Necessitar
+- Gostar — Agradar / agradar-li
+- Falar — Parlar
+- Entender — Entendre
+- Ajudar — Ajudar
+- Procurar — Cercar / buscar
+- Esperar — Esperar
+- Chamar — Trucar / cridar
+- Abrir — Obrir
+- Fechar — Tancar
+#### 3. Viatge i direccions
+- Aeroporto — Aeroport
+- Avião — Avió
+- Ônibus — Autobús
+- Estação — Estació
+- Táxi — Taxi
+- Carro — Cotxe
+- Trem — Tren
+- Metrô — Metro
+- Rua — Carrer
+- Praça — Plaça
+- Esquerda — Esquerra
+- Direita — Dreta
+- Em frente — Tot dret / endavant
+- Perto — A prop
+- Longe — Lluny
+- Entrada — Entrada
+- Saída — Sortida
+- Banheiro — Bany / lavabo
+- Hotel — Hotel
+- Quarto — Habitació
+- Reserva — Reserva
+- Chave — Clau
+#### 4. Menjar i beguda
+- Restaurante — Restaurant
+- Café — Cafè
+- Água — Aigua
+- Vinho — Vi
+- Cerveja — Cervesa
+- Suco — Suc
+- Comida — Menjar
+- Carne — Carn
+- Peixe — Peix
+- Frango — Pollastre
+- Arroz — Arròs
+- Pão — Pa
+- Salada — Amanida
+- Fruta — Fruita
+- Sobremesa — Postres
+- Doce — Dolç
+- Conta — Compte (restaurant)
+- Cardápio — Carta / menú
+- Café da manhã — Esmorzar
+- Almoço — Dinar
+- Jantar — Sopar
+- Lanche — Piscolabis
+#### 5. Compres i diners
+- Loja — Botiga
+- Mercado — Mercat
+- Dinheiro — Diners
+- Cartão — Targeta
+- Preço — Preu
+- Barato — Barato
+- Caro — Car
+- Troco — Canvi (diners)
+- Nota — Bitllet (diners)
+- Moeda — Moneda
+- Tamanho — Mida / talla
+- Grande — Gran
+- Pequeno — Petit
+- Aberto — Obert
+- Fechado — Tancat
+#### 6. Nombres i temps
+- Um — U / un
+- Dois — Dos
+- Três — Tres
+- Quatro — Quatre
+- Cinco — Cinc
+- Dez — Deu
+- Vinte — Vint
+- Cem — Cent
+- Mil — Mil
+- Hora — Hora
+- Dia — Dia
+- Noite — Nit
+- Manhã — Matí
+- Tarde — Tarda
+- Hoje — Avui
+- Amanhã — Demà
+- Ontem — Ahir
+#### 7. Emergències i salut
+- Ajuda — Ajuda
+- Polícia — Policia
+- Hospital — Hospital
+- Farmácia — Farmàcia
+- Médico — Metge
+- Emergência — Emergència
+- Perigo — Perill
+- Doença — Malaltia
+- Dor — Dolor
+- Fogo — Foc
+- Ambulância — Ambulància
+- Passaporte — Passaport
+- Documento — Document
+#### 8. Adjectius comuns i útils
+- Bom — Bo
+- Ruim — Dolent
+- Grande — Gran
+- Pequeno — Petit
+- Quente — Calent
+- Frio — Fred
+- Novo — Nou
+- Velho — Vell
+- Bonito — Bonic
+- Feio — Lleig
+- Fácil — Fàcil
+- Difícil — Difícil
+- Cheio — Ple
+- Vazio — Buit
+- Rápido — Ràpid
+- Devagar — A poc a poc / lent
+- Aqui — Aquí
+- Ali / Lá — Allà
+- Sempre — Sempre
+- Nunca — Mai
+- Muito — Molt
+- Pouco — Poc
+- Mais — Més
+- Menos — Menys
+- Pronto — Llest / preparat

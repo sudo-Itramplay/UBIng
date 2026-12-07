@@ -1,0 +1,59 @@
+---
+assignatura: DS
+tags:
+  - tipus/teoria
+  - assignatura/DS
+---
+
+# Tema 1 - Procès de desenvolupament
+
+- **Q:** Característiques del Software
+  - Mantenibilitat — Capacitat de modificar el codi amb facilitat
+  - Escalabilitat — Capacitat de crèixer en prestacions
+  - Portabilitat — Facilitat de traslladar a altres plataformes
+  - Testabilitat — Capacitat de ser provat per comprovar funcionament
+- **Q:** Passos per fer codi (waterfall)
+  - Definició
+    - Anàlisi requisits del software — Quin sistema cal construir Per asolir l'objectiu
+    - Especificació — Què ha de fer el software
+  - Desenvolupament
+    - Disseny del software — Arquitectura que volem que segueixi
+    - codificació
+    - Prova
+  - Manteniment
+- En en anàlisi de requisits tindrem present els ==Criteris FURPS+==
+- En la etapa de Disseny tindrem en compte els ==Principis de Disseny GRASP i SOLID==  a més de seguir ==els Patron de Disseny==
+- Etapa de Desenvoluoament
+  - Per desenvolupar el Software existeix el ==TDD== i el ==BDD== com a procèssos de desenvolupament
+  - **Q:** Quin és el principi i quines són les dues bases del TDD?
+    - PRINCIPI:Cal escriure NOMES el codi a passar tests
+    - Escriu nomes codi que falla
+    - Elimina codi duplicat
+  - **Q:** Quines són les bases dels Three Amigos
+    - QUIN es el problema
+    - COM es pot resoldre
+    - QUÈ podria passar
+  - **Q:** BDD, quines etapes o requisits bases té?
+    - Al principi:
+      - User Stories
+      - Tests d'Acceptació
+  - **Q:** Defineix els User stories, com a estructuraa
+    - COM A persona
+    - VULL això
+    - PER TAL QUE passi allò
+  - Qui fa els user stories? — El equipo de desarrollo, en colaboración con el cliente o usuario final.
+  - Qui fa els Tests d'Aceptació? — Els developers
+  - **Q:** Defineix els Tests d'Aceptació, com a estructura
+    - GIVEN aquest context
+    - WHEN passi això
+    - THEN obtenim aquest resultat
+    - (Opcional AND, BUT)
+  - **Q:** El BDD i el TDD són compatibles?
+    - Si, poden complementar-se ja que els dos es basen en que creem codi per passar els tests
+    - ![](https://remnote-user-data.s3.amazonaws.com/ZrO3fIY9ZVfNtGbtjkZbecCF6Mf2ph6AtNltV_sAZlOW2UAgwSl1hJbeqayUVT6PLYaURKsbYdfmHZfnyojXG8LID3bLxWOy8IWjVGeK9zPYANctXUgvucvPgFaiFLjt.jpeg)
+- BDD, què fem si passa un test? — refactor i en creem nous Tests
+- TDD, què fem si passa un test? — Refactor i comencem a crear nou codi per passarnou test
+- En definitiva, quin és el procès sistemàtic a lahora de crear software? (estr i implicats) — ![](https://remnote-user-data.s3.amazonaws.com/XFAAgEYRcPn2tO2d9JUUiTvyat34jZlQk11F-gVax3WUJaTIdUK8K6-xUf8BXcfl5_E8DSxtOO71OvsV8mcbgVXoVmMZ-8b7MBtw7nGCIasy77bOlHApejVE5DJJBMP-.jpeg)
+- En general, en quin moment o a què efecta cada fase del procés sistemàtic?
+  - ![](https://remnote-user-data.s3.amazonaws.com/AoJWtV9fD1jODYmCUpiYgWeVC-L9wbolAy8pqA9ns-fB1K-lM7Vsj137C0rUPeZMShrJk_VlsImCRGIJDG-UrXMULBwUdm6nuvTFZn_lT22IrP3D1dOyTlU5fwVvzQmL.jpeg)
+  - Patro Arquitectònic seria el MVC (Model View Controller)

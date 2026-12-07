@@ -19,11 +19,13 @@ tags:
 ## Tres nivells d'ús d'IA
 
 **Referència: Diapositives 3-4**
-| Nivell | Tu | La IA | Temps |
-|---|---|---|---|
-| **L0 · SE 1.0** (manual) | Entendre, dissenyar, escriure, testar, depurar | Res | Escriure i depurar |
-| **L1 · SE 2.0** (AI-assisted) | Conduir cada pas: demanar, llegir, editar | Suggereix codi, respon preguntes | Demanar, llegir, arreglar suggeriments |
-| **L2 · SE 3.0** (agentic) | Escriure **l'objectiu i els tests**; revisar | **Planifica, edita, executa, itera** | Especificar i revisar |
+
+| Nivell                        | Tu                                             | La AI                                | Temps                                  |
+| ----------------------------- | ---------------------------------------------- | ------------------------------------ | -------------------------------------- |
+| **L0 · SE 1.0** (manual)      | Entendre, dissenyar, escriure, testar, depurar | Res                                  | Escriure i depurar                     |
+| **L1 · SE 2.0** (AI-assisted) | Conduir cada pas: demanar, llegir, editar      | Suggereix codi, respon preguntes     | Demanar, llegir, arreglar suggeriments |
+| **L2 · SE 3.0** (agentic)     | Escriure **l'objectiu i els tests**; revisar   | **Planifica, edita, executa, itera** | Especificar i revisar                  |
+
 
 - Els noms SE 1.0/2.0/3.0 són **artefacte didàctic**, no estàndard. **Vibe coding no és un nivell**: acceptar codi que no has llegit i no pots explicar — throwaway sí, producte **mai**.
 > [!quote] You are accountable for every line your team hands in.
@@ -46,9 +48,13 @@ tags:
 ## El risc inclou la verificació
 
 **Referència: Diapositiva 9**
-| Fàcil de verificar | Difícil de verificar |
-|---|---|
-| Funció amb entrades/sortides clares; tests unitaris diuen **pass/fail**. Ex.: cercar per títol | Model amb la mètrica bona però **data leakage**: corre i imprimeix un número. Ex.: recomanacions personalitzades |
+
+| Fàcil de verificar                                                                               | Difícil de verificar                                                                                             |
+| ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| Funció amb entrades/sortides clares; tests unitaris diuen **pass/fail**. *Ex.: cercar per títol* | Model amb la mètrica bona però **data leakage**: corre i imprimeix un número. Ex.: recomanacions personalitzades |
+
+
+
 
 > [!quote] Risk (1–5) = the highest of technical uncertainty, ambiguity and verification difficulty.
 > Pregunta clau: *si això estigués malament, com ho descobriríem?*
@@ -78,16 +84,16 @@ tags:
 
 ## FITXA de repàs
 
-| Element | Què és | Regla clau |
-|---|---|---|
-| **Cost mogut** | Cicle Specify→Generate→Review→Fix→Integrate | S'estimen les **5 fases**, no només Generate |
-| **L0/L1/L2** | Manual / AI-assisted / Agentic | **Vibe coding no és un nivell** |
-| **Mida vs velocitat** | Els punts mesuren mida; la velocitat es mesura | Es vota **mida, no velocitat** |
-| **Risc (1–5)** | Màxim d'incertesa tècnica, ambigüitat i verificació | Inclou **verificar** (data leakage) |
-| **Story com a spec** | Criteria testables + out of scope + Risk + mode | Sense criteria escrites → **no ready** |
-| **Velocitat** | Sprint 1: 1/3 × membres × dies, sense bonus IA | **Mesurada**, mai assumida |
-| **Timebox L2** | Límit fixat abans (3 intents / 30 min) | Reescriure spec · dividir · **baixar de nivell** |
-| **DoD amb IA** | 6 criteris (explicar cada línia, inici net...) | La targeta diu **com s'ha usat la IA** |
+| Element               | Què és                                              | Regla clau                                       |
+| --------------------- | --------------------------------------------------- | ------------------------------------------------ |
+| **Cost mogut**        | Cicle Specify→Generate→Review→Fix→Integrate         | S'estimen les **5 fases**, no només Generate     |
+| **L0/L1/L2**          | Manual / AI-assisted / Agentic                      | **Vibe coding no és un nivell**                  |
+| **Mida vs velocitat** | Els punts mesuren mida; la velocitat es mesura      | Es vota **mida, no velocitat**                   |
+| **Risc (1–5)**        | Màxim d'incertesa tècnica, ambigüitat i verificació | Inclou **verificar** (data leakage)              |
+| **Story com a spec**  | Criteria testables + out of scope + Risk + mode     | Sense criteria escrites → **no ready**           |
+| **Velocitat**         | Sprint 1: 1/3 × membres × dies, sense bonus IA      | **Mesurada**, mai assumida                       |
+| **Timebox L2**        | Límit fixat abans (3 intents / 30 min)              | Reescriure spec · dividir · **baixar de nivell** |
+| **DoD amb IA**        | 6 criteris (explicar cada línia, inici net...)      | La targeta diu **com s'ha usat la IA**           |
 
 ## Dubtes / a revisar
 

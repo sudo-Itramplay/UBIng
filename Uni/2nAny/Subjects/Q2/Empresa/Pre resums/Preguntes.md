@@ -1,0 +1,82 @@
+---
+assignatura: EMP
+tags:
+  - tipus/parcial
+  - assignatura/EMP
+---
+
+# Preguntes
+
+- Concentracions
+  - **Q:** Els motius principals
+    - legals
+    - fiscals
+    - racionalització
+    - financers
+    - eliminar competència
+  - **Q:** Horitzontal
+    - Estratègia empresarial per unificar empreses de  = sector i = nivell de la cadena de producció
+    - Es centra en augmentar ingressos
+  - **Q:** Vertical
+    - Estratègia empresarial per controlar més etapes del procès de producció
+    - Es centra en reduir costos
+- Racionalització empresarial — Juntar-se amb gent
+### TIR/TRI — Taxa Interna de Retorn
+  - TRI - definició
+### VAN — Valor Actual Net
+  - **Q:** VAN - Definició
+    - criteri d'inversió que consisteix en actualitzar els cobraments i pagamentsd'un projecte o inversió per conèixer tot el que es vaa guanyar o perdre amb aquesta inversió.
+    - VAN = $beneficis - gastos;$ es calcula amb el flux de caixa i interes (no és exactam,ent així)
+- payback
+- Valor capitalitzat — portar els valors(rendiment) al futur
+- Valor actualitzat — portar els valors(rendiment) a la actualitzat
+- **Q:** el Marge Brut Unitari tiene las siguientes características:
+  - También se le puede llamar Marge de Contribució, Marge de Benefici o Marge de Cobertura
+  - Se define como el beneficio directo que obtiene una empresa por la venta de una unidad de bien o servicio
+  - Es la diferencia entre el precio de venta unitario (sin Impuestos) de un producto y su coste variable de producción unitario
+#### Cooperativa
+  - Mínimo de Socios para una Cooperativa
+  - La legislación española, específicamente la Ley de Cooperativas (a nivel estatal y las leyes autonómicas), establece un número mínimo de socios para constituir una cooperativa. Generalmente, se requiere un mínimo de tres socios para la formación de una cooperativa de primer grado (que es la forma más común de cooperativa y la que Marc probablemente querría formar).
+  - Dado que Marc solo tiene otro socio (es decir, en total son dos personas), no alcanzan el mínimo legal requerido para constituir una cooperativa.
+  - Por qué las otras opciones no son correctas:
+    - a. Será una sociedad colectiva cooperativa: Una sociedad colectiva y una cooperativa son formas jurídicas completamente diferentes. Una sociedad colectiva es una sociedad personalista donde los socios responden de forma ilimitada y solidaria, mientras que una cooperativa tiene una estructura y objetivos distintos (priman las personas sobre el capital). No son combinables de esta manera.
+    - c. Será una sociedad cooperativa de primer grado: Aunque la intención de Marc podría ser formar una cooperativa de primer grado, no puede hacerlo con solo dos socios. Las cooperativas de primer grado son las formadas por personas físicas o jurídicas para satisfacer sus necesidades comunes, pero requieren ese mínimo de socios.
+    - d. Será una sociedad cooperativa de segundo grado: Las cooperativas de segundo grado son aquellas formadas por otras cooperativas. Es decir, son cooperativas "madre" que agrupan a cooperativas más pequeñas. Marc, como persona física, no puede formar una cooperativa de segundo grado directamente.
+- **Q:** maduració econòmic
+  - dsd que obtens materies fins que generes producte
+- **Q:** maduració financer
+  - marge de la inversió
+- **Q:** Fons maniobra
+  - Els recursos permanents necessaris per a finançar les activitats de l'empresa durant el període de maduració financer
+  - Què pots perdre de inversió pq no t'afecti
+- **Q:** Solvència
+  - abarca los compromisos de pago a largo plazo.
+  - Llarg termini
+- **Q:** Liquiditat
+  - Medeix capacitat pagar curt termini
+  - Curt termini
+- **Q:** L’ Apalancament Operatiu.....: — es defineix com la relació entre costos fixos i costos variablesutilitzats per una empresa en la producció de béns.
+- El cost fix .....: — representa una despesa invariable en relació a la quantitat de béns o serveis aconseguits durant un espai de temps determinat
+- El Període mitjà de d’aprovisionament....: — És el número de dies que les matèries primeres són al magatzem.
+- Segons Sampedro la decisió de la localització Empresarial està determinada, **entre d’altres**, per .....:
+  - a. Sampedro no va tractar mai el tema de la localització Empresarial
+  - b. **només** per moviments propis de l’empresa sense tenir en compte els
+  - moviments de la competència
+  - c. Cap de les afirmacions és correcta
+  - CORRECTE*d. els moviments d’empreses o conjunts empresarials (fusió,absorció,...)*
+- factorins — Finançament extern, un tipus on ujna empresa paga deutes d'un altre
+- . Amortización de Activos (o Contable) — Se refiere a la pérdida de valor de un activo (ya sea tangible o intangible) debido a su uso, el paso del tiempo, el desgaste o la obsolescencia. En contabilidad, la amortización es el proceso de distribuir el coste de adquisición de un activo a lo largo de su vida útil estimad
+- d. Els empleats mai poden ser una font de finançament per a l'empresa.
+- Indiqueu quina de les següents opcions és vàlida per a reduir el punt mort: — Reduir el cost variable unitari.
+- **Q:** si una empresa que es dedica a vendre ordinadors i tarda 20 dies a vendre un ordinador, després de pagar-lo al proveïdor i després tarda 10 dies a cobrar, el Període Mitjà de maduració serà...
+  - 30 dies
+- **Q:** Un bon màrqueting estratègic..
+  - sol utilitzar eines com el DAFO, anàlisi de mercat, matriu BCG, anàlisi ABC de la cartera de clients, ...
+  - normalment ajuda a trobar possibles nínxols de mercat on focalitzar l'esforç d'una empresa o segments de mercat potencialment útils, sempre dins d'un mercat cada vegada més competitiu i turbulent.
+  - treballa sobre una gran varietat d'elements que es poden traduir en estratègies de màrqueting de diferent tipus.
+- El cost variable .....: — depèn de les variacions que afectin al volum de negoci generat per una empresa.
+- societat anònima:
+- **Q:** El Balanç de situació....:
+  - És el document comptable que informa sobre la situació de l'empresa presentant els seus drets i obligacions, així com el seu capital i reserves, valorats d'acord amb els criteris de comptabilitat, generalment acceptats, en un moment determinat del temps.
+- Totes les respostes son correctes, tendencia positiva /40
+- cap respostes son correctes, tendencia negativa 1/40
