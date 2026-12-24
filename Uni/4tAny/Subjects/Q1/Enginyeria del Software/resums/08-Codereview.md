@@ -38,6 +38,11 @@ Revisió **sense executar** el codi, de dues maneres: **Code Review** (AKA **Pee
 > [!tip] Static → **abans** d'integrar (CI) · dynamic → **després** (QA team). Coverage ≠ qualitat: un test **sense asserts** pot donar 100%. **Mutation testing** canvia el codi (`a >` → `>=`); si cap test falla, el mutant **sobreviu** → es mesura per **mutants morts**, no per cobertura.
 > Files noves (diapo 22): **Self-review** (autor llegeix **tot el diff**, abans del PR) · **AI assistant** (prompts, mentre escriu) · **AI review bot** (advisory, en obrir el PR) · **Mutation testing** (eina + persona, cada nit).
 
+> [!note] Definicions curtes (per memoritzar)
+> - **Static analysis**: anàlisi **sense executar** el codi, feta per una **eina** (lint, mètodes formals que demostren propietats). S'executa **abans** d'integrar a CI.
+> - **Dynamic analysis**: anàlisi **mentre el codi s'executa** (coverage, valgrind, profiling, race conditions/deadlocks). S'executa **després** d'integrar, equip QA.
+> - **Mutation testing**: tècnica per mesurar la **qualitat dels tests**, no la cobertura. Es modifica el codi font (`a > b` → `a >= b`); si cap test falla, el mutant **sobreviu** → el test és feble. Es mesura per **mutants morts**. Eines: PIT (Java), Stryker (JS/.NET), mutmut (Python).
+
 ## Quadrants i proves no funcionals (diapos 10-11)
 |     |     |
 | --- | --- |

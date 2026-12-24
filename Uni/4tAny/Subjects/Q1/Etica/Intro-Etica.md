@@ -4,7 +4,7 @@ aliases:
   - Intro Ètica
 tags:
   - tipus/teoria
-  - assignatura/EL
+  - assignatura/ET
 assignatura: EL
 data: "2026-09-17"
 ---

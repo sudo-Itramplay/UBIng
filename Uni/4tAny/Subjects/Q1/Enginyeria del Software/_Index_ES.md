@@ -58,6 +58,20 @@ Teoria T1: Dimarts 17-18 · Lab f00: Dimarts 15-16
 - [[GitHub Actions]]
 - [[Mono-repo i Multi-repo]]
 
+## Resums
+
+- [[Resum-ROI-Planning]] — story points, risk, ROI i planning en una pàgina
+- [[Resum-CI-CD]] — CI/CD, GitFlow (release/hotfix) i estratègies de desplegament
+- [[Resum-Estratègies-Desplegament]] — blue/green, canary, A/B i feature flags
+- [[Resum-Polítiques-Branching]] — avantatges i inconvenients de GitFlow, GitHub Flow i trunk-based
+- [[Resum-Kanban]] — pull vs push, WIP per columna, ACCEPT i polítiques explícites
+- [[Resum-Specs-EARS]] — de la user story a la spec: patrons EARS i checklist (apunt mínim)
+- [[Resum-Definicions]] — xatxi d'una línia per a les preguntes curtes (24 definicions + parells que cauen)
+
+## Exercicis
+
+- [[Exercicis/_Index|Exercicis]] — enunciats + solucions desplegables (CI/CD, Kanban, User Stories)
+
 ## Calendari
 
 Font: calendari del curs 2026-27 (Teoria DT · Pràctiques B,F DT / A,C DC).
@@ -98,6 +112,8 @@ Classes setmanals (Class 1–11) per grups B,F (DT) i A,C (DC): sprints 0–3 am
 ## Preparació examen
 
 - [[Preparació Activitat CI-CD]] — preparació per a l'examen a partir de l'Activitat CI/CD (cas ReservaBCN): 9 tipus d'exercici + variants, pros i contres dels workflows de branching, skeleton de GitHub Actions
+- [[Registre-Examen]] — progrés d'estudi: estat per tema, registre de preguntes i errors recurrents
+- [[Estat-IA-ES]] — instruccions pel dia de l'examen (què vull i com treballar)
 
 ## Examen
 

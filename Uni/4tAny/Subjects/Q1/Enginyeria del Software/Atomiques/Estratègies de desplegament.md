@@ -23,4 +23,4 @@ Incloure un **stage de desplegament** abans del **release** que utilitza un **en
 > - **A/B** = **dues versions** per mesurar **reacció** (experiment).
 > - **Flags** = **switch en runtime**, sense redeploy.
 
-Vegeu també: [[CD]] · [[CI]]
+Vegeu també: [[CD]] · [[CI]] · [[Resum-Estratègies-Desplegament]]

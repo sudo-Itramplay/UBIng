@@ -58,6 +58,10 @@ Teoria T1: Dimarts 17-18 · Lab f00: Dimarts 15-16
 - [[GitHub Actions]]
 - [[Mono-repo i Multi-repo]]
 
+## Resums
+
+- [[Resum-ROI-Planning]] — story points, risk, ROI i planning en una pàgina
+
 ## Calendari
 
 Font: calendari del curs 2026-27 (Teoria DT · Pràctiques B,F DT / A,C DC).

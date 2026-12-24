@@ -37,6 +37,10 @@ tags:
 
 - **Source Branching**: copiar i registrar-hi **tots els canvis**; **branch per persona** per evitar conflicts · **Mainline**: branch **única i compartida** = **estat actual** del producte · **Healthy Branch**: a cada commit, **checks automàtics** (build + tests).
 - **Feature Branching**: feina d'una feature a la **seva branch**, s'integra quan està **completa** · integrar **sovent** → més merges però **menys complexitat i risc**.
+
+> [!note] **Healthy branch = la base de CI**
+> CI només funciona si cada commit a la mainline és un **healthy commit**: el **build i els tests automàtics passen en un entorn net** (el del CI), no només a la màquina de qui l'ha escrit. Per això cal **required status checks** + **branch protection**, i cal **buildar el resultat del merge**: dos PRs verds per separat poden fallar combinats. «A mi em passa al portàtil» **no** és un healthy branch.
+
 ## Continuous Integration (CI)
 
 **Referència: Diapositives 10-11** → [[CI]]

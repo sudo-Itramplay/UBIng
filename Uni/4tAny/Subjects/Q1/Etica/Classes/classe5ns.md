@@ -100,7 +100,14 @@ MHC
 
 Mirar els payoffs i per tenir un huma per entendre pq fa el q faci
 
-quin valor te l autonomia i pq el volem mantenir 
+quin valor te l autonomia i pq el volem mantenir
+
+
+tot i matar a molta gent no era psicopata i era normal, i els diagnostics no apuntaven a allò i que ell havia complert ordres i que ell havia fet el seu deure 
+
+el mal més gran ve de no pensar 
+
+
 
 
 

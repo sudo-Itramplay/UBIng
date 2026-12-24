@@ -70,6 +70,13 @@ tags:
 
 > [!tip] **Review = producte** · **Retrospective = procés**. El parell que més es confon a l'examen.
 
+> [!note] **Sprint Retrospective — què és exactament**
+> És la reunió de **tancament del sprint centrada en el PROCÉS**, no en el producte. Es fa **després** de la Sprint Review.
+> - **Qui hi és:** només **ScrumMaster + Team**. La **Product Owner NO hi participa**.
+> - **Què s'hi fa:** mirar què ha funcionat bé i què es pot millorar, acordar les **causes** i proposar **canvis concrets** per al sprint següent.
+> - **Per a què:** és l'«inspect and adapt» del **com treballem** (la Review és el del **què hem construït**).
+> - **Exemple:** «els PRs arriben massa grans per revisar → a partir de dilluns, PRs de menys de 400 línies».
+
 ## La nova Sprint — **Referència: Diapositives 24-25**
 - L'agregació de tot l'esforç del **Release Backlog** permet crear el **Release Burndown Chart**. "Everything is completely **finished** every Sprint": codi, tests, documentació... tot.
 
