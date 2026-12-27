@@ -30,19 +30,8 @@
               "icon": "lucide-file",
               "title": "10-AgentsTeamsCI"
             }
-          },
-          {
-            "id": "1d9b3d0fc5498ee2",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -192,8 +181,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "1d9b3d0fc5498ee2",
+  "active": "240399284ce5aedc",
   "lastOpenFiles": [
+    "Personal/Inversió/6-Sentit-critic/Sentit critic - MOC.md",
     "Uni/2nAny/Subjects/Q1/Disseny de Software/Tema 2 - Especificació de Producte/Tema 2.2 - Procès d'Especificació.md",
     "Uni/2nAny/Subjects/Q1/Disseny de Software/Tema 2 - Especificació de Producte/Tema 2.1 - Anàlisi de Requisits.md",
     "Uni/2nAny/Subjects/Q1/Disseny de Software/Tema 1 - Proces de Develop/Tema 1 - Procès de desenvolupament.md",
@@ -222,7 +212,6 @@
     "Personal/Antonio&Co/BrainStorm.md",
     "Personal/Antonio&Co",
     "Altres/Linux/Tmux.md",
-    "Personal/Idiomes/Portugues/Paraules més comuns.md",
     "Personal/Idiomes/Portugues",
     "Uni/2nAny/Subjects/Q2/Empresa/Pre resums",
     "Uni/2nAny/Subjects/Q2/Empresa/Temes",
