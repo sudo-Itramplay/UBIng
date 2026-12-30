@@ -46,6 +46,8 @@ Els resums complets de més de 250 línies s'han mogut a `PDFs/`.
 - [[ML9 — NN]] — Resum complet ML9 (D1-54, PDF ML9 NN)
 
 ### Àtomics
+- [[No Free Lunch]]
+- [[Mètriques]]
 - [[Descens del Gradient Estocàstic]]
 - [[R-quadrat]]
 - [[Error Estàndard dels Coeficients]]
@@ -70,7 +72,9 @@ Apunts de classe (sense processar):
 *(buit — quan hi hagi data, crear `01-Parcial-1/`)*
 
 ## Examen
-*(buit)*
+- [[Examen/Examen AA — Registre|Examen AA — Registre]] — estat, què entra i prioritats
+- [[Examen/Errors i punts febles|Errors i punts febles]] — errors comesos i temes a repassar
+- [[Examen/Estratègies per evitar l'overfitting|Estratègies per evitar l'overfitting]] — recull transversal (prioritari)
 
 ---
 [[Uni/4tAny/Horaris|Horari 4t]] · [[Home]]

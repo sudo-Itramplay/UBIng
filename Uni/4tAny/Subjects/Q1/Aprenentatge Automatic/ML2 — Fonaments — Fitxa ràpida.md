@@ -53,7 +53,7 @@ tags:
 Amb l'exemple de **predir el preu mitjà de l'habitatge per districte** a partir del cens de Califòrnia:
 
 - **Emmarcar el problema**: primer de tot, l'**objectiu de negoci** — construir el model sovint **no és l'objectiu final**; com esperen fer-lo servir i treure'n profit? L'objectiu determina **quins algoritmes triar**, **quina mètrica de rendiment** i **quant esforç/precisió** gastar. **Hi ha un mètode actual?** Si no, quin ha de ser la nostra **referència**?
-- **Mètriques de rendiment** (D14), típiques de la **regressió**:
+- **Mètriques de rendiment** (D14), típiques de la **regressió** (veure guia completa a [[Mètriques]]):
 
   $$\text{RMSE}(X, h) = \sqrt{\frac{1}{m}\sum_{i=1}^{m}\big(h(x^{(i)}) - y^{(i)}\big)^{2}}, \qquad \text{MAE}(X, h) = \frac{1}{m}\sum_{i=1}^{m}\big|h(x^{(i)}) - y^{(i)}\big|$$
 

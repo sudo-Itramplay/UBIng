@@ -180,6 +180,7 @@ $$\hat{\beta}^*_0 = \hat{\beta}_0 + \log\frac{\pi}{1-\pi} - \log\frac{\tilde{\pi
 ## Enllaços relacionats
 - [[Regressió Logística]]
 - [[Avaluació de Classificadors]]
+- [[Mètriques]] — guia visual completa (matriu de confusió, ROC/AUC, què penalitza cada mètrica)
 - [[ML3 — Regressió]]
 - [[Descens del Gradient Estocàstic]]
 - [[ML5 — SVM]]

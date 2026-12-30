@@ -28,4 +28,4 @@ tags:
 
 > [!important] **Amb dades desbalancejades l'accuracy enganya**: mirar precision/recall i fer servir el **macro-average** entre classes (cada classe pesa igual, no cada mostra).
 
-**Veure també:** [[ML4 — Classificació]] · [[ML5 — SVM]] · [[ML6 — Machine Bias]]
+**Veure també:** [[Mètriques]] (guia visual completa amb ROC/AUC i tipus d'error) · [[ML4 — Classificació]] · [[ML5 — SVM]] · [[ML6 — Machine Bias]]
